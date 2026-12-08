@@ -1,0 +1,10 @@
+# Local evidence, machine-specific profiles, and private scratch files
+/.local/
+
+# Local ticket bundles
+/tickets/*.zip
+
+# Environment files may contain credentials
+.env
+.env.*
+!.env.example
