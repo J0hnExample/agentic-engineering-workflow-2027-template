@@ -2,19 +2,66 @@
 
 [Deutsch](README.de.md)
 
-You rename a document, close the editor and reopen it. The old title is back. Give that sequence to your coding agent as the acceptance check. Its handoff should say which title appeared in the editor and what still needs a person to try.
-
-Use the same approach for a single fix or a series of tickets. Keep the standing rules in your existing project instructions and put the next check on the board your team already uses. A [standalone ticket](templates/ticket.md) is available if you need one.
+Use this template to agree with your coding agent on what to build and how you will check the result. [AGENTS.md](AGENTS.md) holds the working rules. A [ticket](templates/ticket.md) records one request and the next step.
 
 ## Quick start
 
-Open your project or an empty folder in a coding agent that can read the template and your project files. Send this prompt.
+Open your project or an empty folder in a coding agent that can also read the template. You can start with two text files, one for the rules and one for the first ticket. If you already have project instructions and a board, keep using them.
+
+Replace the first paragraph of this prompt with your idea, who it is for and an example of the result you expect. For an existing project, just describe the first change you want.
 
 ```text
-Read https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.md and inspect my project. Follow the links for my project type. Use the existing instructions, board and launch command where available. Ask only about decisions that would change the setup. Show me which files or board entries you propose to change and why. After I confirm, set up those parts. If you copy template material, include the source credit and license notice. Bring in the whole template only if I ask.
+I want a browser-based recipe calculator for my kitchen.
+If 2 servings need 200 g, the calculator should show 300 g for 3 servings.
+
+Read https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.md
+and follow the links to the working rules and guidance for my project type.
+Inspect the project folder. Use the existing rules, board and launch command
+where available. Ask only about decisions that would change the setup.
+Propose the rules and the first ticket. Show me which files or board entries
+you would change or create and why.
+Wait for my confirmation. Then set up only the agreed parts
+and show me the next step. Hold off on implementation.
+Bring in the whole template only if I ask. Include the source credit and
+license notice with any template text you copy.
 ```
 
-Working offline? Substitute the path to the downloaded README. To create a new repository with the full set of templates, choose **Use this template** on GitHub.
+**Working offline or using a specific version?** Extract the full archive. Replace the URL in the prompt with the path to `README.md` in the extracted folder. Keep the other files there so the agent can follow the links. You can also copy the [ticket template](templates/ticket.md) on its own.
+
+To create a new repository with the full template, choose **Use this template** on GitHub.
+
+## From an empty folder to your first review
+
+You agree to put the rules in `AGENTS.md` and the first ticket in `servings.md`. Here is what the ticket might look like.
+
+```text
+# Adjust a quantity for a different number of servings
+
+I want to convert a quantity in grams without storing recipes.
+I should be able to open index.html locally in my browser.
+I will check both cases myself.
+
+- [ ] Scale 200 g from 2 servings to 3. Expect 300 g.
+- [ ] Enter 0 for the original number of servings. Expect a warning.
+      Change it back to 2. Expect 300 g again.
+
+Only setup is approved. The page does not exist yet.
+Next, propose a plan for the page and wait for my decision.
+```
+
+**In a new chat**, use this prompt to continue. If you use a board, replace the filename with your ticket ID.
+
+```text
+Read the project rules and servings.md. Briefly summarize the current state
+and open issues. Take the next authorized step. If you need a decision from me
+to proceed, ask first. Update the ticket.
+```
+
+The agent proposes three fields for grams, original servings and desired servings. You reply, “Implement the plan and check both cases.” In this example the agent adds the following to the ticket.
+
+> **First revision tested** — The page shows 300 g, warns on 0 and shows 300 g again after the correction. Your review is still pending.
+
+Open `index.html` yourself and try both cases. If they work, you can say “I tried both cases and accept this revision.” The agent records your decision separately from the test results. Integration and publication are separate decisions.
 
 ## Choose a starting point
 

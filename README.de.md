@@ -2,19 +2,67 @@
 
 [English](README.md)
 
-Du benennst ein Dokument um, schließt den Editor und öffnest es erneut. Wieder steht der alte Titel da. Gib deinem Coding-Agenten genau diesen Ablauf als Abnahmeprüfung. In der Übergabe soll stehen, welchen Titel der Editor angezeigt hat und was noch jemand ausprobieren muss.
-
-Das funktioniert für eine kleine Reparatur und für eine Ticketserie. Die dauerhaften Regeln gehören in die vorhandenen Projektanweisungen, die nächste Prüfung aufs Board, das ihr bereits nutzt. Bei Bedarf gibt es eine [einzeln nutzbare Ticketvorlage](templates/ticket.de.md).
+Mit dieser Vorlage vereinbarst du mit deinem Coding-Agenten, was er umsetzen soll und wie du das Ergebnis prüfst. Die Arbeitsregeln stehen in [AGENTS.md](AGENTS.md) und liegen auch [auf Deutsch](AGENTS.de.md) vor. Ein [Ticket](templates/ticket.de.md) hält den einzelnen Auftrag und den nächsten Schritt fest.
 
 ## Schnellstart
 
-Öffne dein Projekt oder einen leeren Ordner in einem Coding-Agenten, der die Vorlage und deine Projektdateien lesen kann. Schick ihm diesen Prompt.
+Öffne dein Projekt oder einen leeren Ordner in einem Coding-Agenten, der auch die Vorlage lesen kann. Zum Start genügen zwei Textdateien, eine für die Regeln und eine für das erste Ticket. Hast du schon Projektanweisungen und ein Board, verwende sie weiter.
+
+Passe den ersten Absatz des Prompts an. Was möchtest du für wen entwickeln? Woran erkennst du, dass es funktioniert? Bei einem bestehenden Projekt genügt die erste gewünschte Änderung.
 
 ```text
-Lies https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.de.md und schau dir mein Projekt an. Arbeite auf Deutsch. Folge den Links für meine Projektart. Nutze vorhandene Anweisungen, das Board und den üblichen Startbefehl. Frag nur nach Entscheidungen, die die Einrichtung verändern würden. Zeig mir, welche Dateien oder Tickets du ändern würdest und warum. Richte nach meiner Bestätigung diese Teile ein. Wenn du Vorlagentext übernimmst, füge die Quellenangabe und den Lizenzhinweis bei. Die ganze Vorlage übernimmst du nur, wenn ich darum bitte.
+Ich möchte für meine Küche einen Rezeptrechner im Browser.
+Wenn ich für 2 Portionen 200 g brauche, soll er für 3 Portionen 300 g anzeigen.
+
+Lies https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.de.md
+und die verlinkten Arbeitsregeln und Hinweise für meine Projektart.
+Arbeite auf Deutsch. Prüfe den Projektordner. Nutze bestehende Regeln,
+das Board und den üblichen Startbefehl, falls vorhanden. Frage nur nach
+Entscheidungen, die die Einrichtung verändern.
+Schlage mir die Regeln und das erste Ticket vor. Zeige mir, welche Dateien
+oder Board-Einträge du dafür ändern oder anlegen würdest und warum.
+Warte auf meine Bestätigung. Richte dann nur die vereinbarten Teile ein
+und zeige mir den nächsten Schritt. Beginne noch nicht mit der Umsetzung.
+Übernimm die ganze Vorlage nur auf Wunsch. Füge bei übernommenem Text
+Quellenangabe und Lizenzhinweis bei.
 ```
 
-Offline kannst du die URL durch den Pfad zur heruntergeladenen README ersetzen. Für ein neues Repository mit der vollständigen Vorlage wähle auf GitHub **Use this template**.
+**Offline oder mit einer bestimmten Version** — Entpacke das vollständige Archiv. Ersetze die URL im Prompt durch den Pfad zur `README.de.md` im entpackten Ordner. Lass die übrigen Dateien dort, damit der Agent den Links folgen kann. Die [Ticketvorlage](templates/ticket.de.md) kannst du auch einzeln kopieren.
+
+Für ein neues Repository mit der vollständigen Vorlage wähle auf GitHub **Use this template**.
+
+## Vom leeren Ordner zur ersten Abnahme
+
+Du bestätigst den Vorschlag, die Regeln in `AGENTS.md` und das erste Ticket in `portionen.md` abzulegen. So könnte das Ticket aussehen.
+
+```text
+# Portionen umrechnen
+
+Ich möchte eine Menge in Gramm umrechnen, ohne Rezepte zu speichern.
+Die Seite soll sich lokal über index.html im Browser öffnen lassen.
+Ich prüfe selbst beide Fälle.
+
+- [ ] 200 g für 2 Portionen auf 3 umrechnen. Erwartet sind 300 g.
+- [ ] Ändere die ursprüngliche Portionszahl von 2 auf 0. Ein Hinweis erscheint.
+      Setze sie wieder auf 2. Die Seite zeigt wieder 300 g an.
+
+Bisher ist nur die Einrichtung bestätigt. Die Seite gibt es noch nicht.
+Lege mir als Nächstes den Plan für die Seite vor und warte auf meine Entscheidung.
+```
+
+**Im nächsten Chat** kannst du mit diesem Prompt weiterarbeiten. Ersetze bei Bedarf den Dateinamen durch die Ticketnummer auf deinem Board.
+
+```text
+Lies die Projektregeln und portionen.md. Fasse den Stand und offene Punkte kurz
+zusammen. Führe den nächsten beauftragten Schritt aus. Wenn du dafür meine
+Entscheidung brauchst, frag mich zuerst. Aktualisiere das Ticket.
+```
+
+Der Agent schlägt drei Felder für Gramm, bisherige und gewünschte Portionszahl vor. Du antwortest „Setze den Plan um und prüfe beide Fälle.“ Im Beispiel ergänzt der Agent das Ticket.
+
+> **Erste Fassung geprüft** — Die Seite zeigt 300 g an, warnt bei 0 und zeigt nach der Korrektur wieder 300 g an. Deine Abnahme steht noch aus.
+
+Öffne nun selbst `index.html` und probiere beide Fälle aus. Wenn alles passt, kannst du sagen „Ich habe beide Fälle geprüft und nehme diese Fassung ab.“ Der Agent trägt deine Entscheidung getrennt vom Prüfergebnis ein. Über Integration und Veröffentlichung entscheidest du gesondert.
 
 ## Welcher Einstieg passt?
 
@@ -27,7 +75,7 @@ Offline kannst du die URL durch den Pfad zur heruntergeladenen README ersetzen. 
 
 ## Mit einem Ticket arbeiten
 
-Für eine kleine Korrektur genügt ein Beispiel wie „Nach dem Umbenennen von Entwurf in Bericht soll beim erneuten Öffnen Bericht erscheinen.“ Prüfe das direkt und notiere den angezeigten Titel.
+Für eine kleine Korrektur genügt ein Satz wie „Wenn ich das Dokument von Entwurf in Bericht umbenenne und erneut öffne, soll der Editor Bericht anzeigen.“ Prüfe das direkt und notiere den angezeigten Titel.
 
 Verteilen sich Speichern und Anzeigen auf zwei Tickets, vereinbart eine gemeinsame Abnahme. Sobald der Speichertest bestanden ist, kann das zweite Ticket beginnen, sofern keine Entscheidung mehr aussteht. Braucht die Dokumentliste jetzt ebenfalls den Titel, halte fest, dass der Speicher ihn an die Liste liefert. Prüfe beide Ansichten nach dem Neustart.
 

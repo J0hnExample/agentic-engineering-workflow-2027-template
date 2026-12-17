@@ -1,5 +1,7 @@
 # [Ticket-ID] — [beobachtbares Ergebnis]
 
+> Für kleine Korrekturen genügt oft eine Zeile wie „Ändere im Editor nur die Beschriftung der Schaltfläche von ‚OK‘ zu ‚Speichern‘. Ich prüfe sie bei geöffnetem Dokument.“ Lass die übrigen Abschnitte dann weg und ergänze nach der Prüfung Stand und Ergebnis.
+
 **Ziel und Umfang** — Wer soll was tun können? Wo endet der Auftrag?
 
 **Einstieg** — Wo beginnt der Ablauf? Welche Quellen und Voraussetzungen braucht die nächste Person?

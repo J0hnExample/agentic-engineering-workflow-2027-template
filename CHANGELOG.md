@@ -2,9 +2,11 @@
 
 ## 0.6.0 · Unreleased / Unveröffentlicht
 
+- The quick start follows a recipe calculator from an empty folder to personal acceptance, with offline instructions, a prompt for the next chat and a short ticket format for small fixes.
 - Tickets capture scope, prerequisites, changing dependencies and additions. A rename example shows how to check the full request against current evidence.
 - Related tickets can proceed after technical checks and share one acceptance decision. Handoffs support a fresh session. Integration and publication remain separate steps.
 
+- Der Schnellstart führt am Beispiel eines Rezeptrechners vom leeren Ordner bis zur persönlichen Abnahme. Er ergänzt Hinweise zur Offline-Nutzung und einen Prompt für den nächsten Chat. Für kleine Korrekturen gibt es eine Ticketkurzform.
 - Tickets erfassen Umfang, Voraussetzungen, geänderte Abhängigkeiten und Nachträge. Das Umbenennen eines Dokuments zeigt, wie aktuelle Nachweise den gesamten Auftrag abdecken.
 - Zusammengehörige Tickets können nach technischer Prüfung aufeinanderfolgen und gemeinsam abgenommen werden. Die Übergabe ermöglicht einen Einstieg ohne Chatverlauf. Integration und Veröffentlichung bleiben eigene Schritte.
 

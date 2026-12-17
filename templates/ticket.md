@@ -1,5 +1,7 @@
 # [Ticket ID] — [observable result]
 
+> For a small fix, one line is often enough. “In the editor, change only the button label from ‘OK’ to ‘Save’. I’ll check it with a document open.” In that case, skip the remaining sections and add the tested revision and result after the check.
+
 **Outcome and scope** — Who needs to do what? Where does the work end?
 
 **Start here** — Where does the journey begin? What sources and prerequisites will the next person need?
