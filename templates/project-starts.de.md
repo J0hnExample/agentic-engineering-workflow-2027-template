@@ -2,15 +2,17 @@
 
 [English](project-starts.md) · [Auswahl](../README.de.md)
 
-Wähle für den nächsten nutzbaren Stand einen Ablauf. Ein Simulator kann eine Weboberfläche haben und eine Pipeline eine App ausliefern. Beim jeweiligen Arbeitsschritt entscheidet der Zweck über die nötigen Prüfungen.
+Wähle für den nächsten nutzbaren Stand einen Ablauf. Ein Simulator kann eine Weboberfläche haben und eine Pipeline eine App ausliefern. Beim jeweiligen Arbeitsschritt entscheidet der Zweck über die nötigen Prüfungen. Fülle vor dem Senden die Platzhalter aus.
 
 ## Planung und Anforderungen
 
-> Ich beginne [Projekt] für [Nutzerkreis]. Eine Person soll [Handlung] ausführen und [Ergebnis] beobachten können. Beginne mit der Planung. Prüfe den Bestand, geeignete Beispiele und das Zielsystem. Probiere bei einem bestehenden Produkt den üblichen Einstieg aus. Halte die kleinste durchgängige Funktion, ihre Anforderungen, Randbedingungen und offenen Entscheidungen fest. Welche Annahmen kann ein Prototyp prüfen? Welche Entscheidung liegt bei mir? Skizziere die Abhängigkeiten und konkretisiere das erste Ticket. Lege mir den Plan vor der Implementierung zur Durchsicht vor.
+> Ich beginne [Projekt] für [Nutzerkreis]. Eine Person soll [Handlung] ausführen und [Ergebnis] beobachten können. Beginne mit der Planung. Prüfe den Bestand, geeignete Beispiele und das Zielsystem. Probiere bei einem bestehenden Produkt den üblichen Einstieg aus und erhalte funktionierende Abläufe. Halte die kleinste durchgängige Funktion, ihre Anforderungen, Randbedingungen und offenen Entscheidungen fest. Welche Annahmen kann ein Prototyp prüfen? Welche Entscheidung liegt bei mir? Skizziere die Abhängigkeiten und konkretisiere das erste Ticket. Lege mir den Plan vor der Implementierung zur Durchsicht vor.
 
-Gib zu jeder Anforderung ein beobachtbares Beispiel an. Für eine wesentliche Architekturentscheidung gehören die betrachteten Alternativen, die Begründung und ein Anlass zur Neubewertung in den Projektstand. Verknüpfe anschließend Anforderung, betroffene Schnittstelle, Ticket und Abnahme. Halte Umsetzung, beobachteten Testbefund und ein noch ausstehendes menschliches Urteil einzeln fest.
+Gib zu jeder Anforderung ein beobachtbares Beispiel an. Halte für wesentliche Architekturentscheidungen Alternativen, Begründung und Anlass zur Neubewertung fest. Verknüpfe Anforderung, betroffene Schnittstelle, Ticket und Abnahmeprüfung. Vermerke, was entschieden wurde und wer es ändern darf. Nenne im ersten Ticket Umfang, Einstieg, Abhängigkeiten und Abnahmeverantwortung. Halte Umsetzung, Prüfbefund und persönliche Entscheidung getrennt fest.
 
 > Setze die vereinbarten Anforderungen aus [Plan] für [Ticket oder freigegebene Folge] um. Protokolliere an jeder Ticketgrenze so viel, dass eine neue Sitzung den Befund wiederholen kann. Übergib an der ersten offenen Entscheidung, für die eine andere Rolle zuständig ist.
+
+Nutze den passenden Projektprompt unten für das erste Ticket.
 
 <a id="cryptography"></a>
 
@@ -66,6 +68,8 @@ Untersucht die Pipeline einen weiteren Agenten, erhält dieser seinen Auftrag un
 
 ## Mehrere Implementierungstickets
 
-> Bearbeite [benannte Tickets] in Abhängigkeitsreihenfolge. Halte für jedes Ticket Ausgangszustand, Einstieg, Abnahmeverantwortung und Stoppbedingung fest. Führe seine Einzelprüfung vor dem Übergang durch. Bei vereinbarten maschinellen Nachweisen darfst du automatisch fortfahren. Unterbrich die abhängige Folge bei fehlgeschlagener Prüfung, geändertem Vertrag, fehlender Voraussetzung oder ausstehender menschlicher Entscheidung. Melde das Ticket und führe unabhängige freigegebene Arbeit fort. Prüfe am integrierten Stand den durchgängigen Ablauf.
+> Bearbeite [benannte Tickets] nach Abhängigkeiten und beachte die Projektregeln. Plane für Tickets desselben Features eine gemeinsame Abnahme. Nenne Ausgangsstand, Einstieg, Abnahmeverantwortung und Stoppbedingungen. Halte neue oder geänderte Abhängigkeiten fest, indem du benennst, wer was für wen bereitstellt. Prüfe das Zusammenspiel.
+>
+> Dokumentiere jede Einzelprüfung. Übertrage Stand, Quellen, Befund und nächsten Schritt ins Folgeticket, falls vorhanden. Fahre automatisch fort, wenn der vereinbarte maschinelle Nachweis vorliegt. Stoppe abhängige Arbeit bei Fehlern, geänderter Schnittstelle, fehlender Voraussetzung oder nötiger persönlicher Entscheidung. Melde das betroffene Ticket und führe unabhängige beauftragte Arbeit fort. Prüfe vor der Abnahme den gesamten Ablauf samt Nachträgen am aktuellen Stand und nenne offene Befunde. Wiederhole die Prüfung nach der Integration.
 
 Eine Backend-Folge kann eine Migration, den API-Leseweg und das Wiederverbinden des Clients umfassen. Prüfe einen bestehenden Datensatz nach der Migration, einen gültigen und einen fehlenden Datensatz über die API sowie eine unterbrochene und wiederholte Clientanfrage. Öffne anschließend die Anwendung erneut und lies denselben Datensatz. Wähle Schutzmaßnahmen passend zur Operation. Bei einer wiederholten Buchung zählt die Vermeidung von Duplikaten, beim Lesen die Zugriffsprüfung, bei langen Aufträgen das sichere Unterbrechen und begrenzte Wiederholen.

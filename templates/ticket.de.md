@@ -1,15 +1,24 @@
 # [Ticket-ID] — [beobachtbares Ergebnis]
 
-**Ziel und Umfang** — Wer braucht die Änderung, was soll die Person damit tun können und wo endet dieses Ticket?
+**Ziel und Umfang** — Wer soll was tun können? Wo endet der Auftrag?
 
-**Hier einsteigen** — Verlinke den Einstieg, relevante Dateien oder eine vereinbarte Entscheidung. Nenne etwaige Voraussetzungen.
+**Einstieg** — Wo beginnt der Ablauf? Welche Quellen und Voraussetzungen braucht die nächste Person?
+
+Bei Bedarf ergänzen und bei Änderungen aktualisieren.
+
+- **Abhängigkeiten** — Wer liefert was für wen? Wie prüfst du das Zusammenspiel im betroffenen Ablauf?
+- **Nachträge** — Was kommt hinzu? Bisherige Anforderungen gelten weiter, sofern ein Nachtrag sie nicht ausdrücklich ersetzt.
 
 ## Abnahme
 
-**Wer nimmt ab?** [Person oder Rolle. Bei einer vereinbarten automatischen Prüfung die Rolle angeben, die sich um Fehlschläge kümmert.]
+**Wer nimmt was ab?** — Benenne die Person oder Rolle und die Tickets, die zum gemeinsamen Ergebnis gehören. Wer klärt fehlgeschlagene automatische Prüfungen?
 
-- [ ] Über [üblichen Einstieg] mit [Testdaten] die [Handlung] ausführen. Erwartet wird [beobachtbares Ergebnis].
+- [ ] Über [üblichen Einstieg] mit [teilbaren Testdaten] die [Handlung] ausführen. Erwartet wird [beobachtbares Ergebnis].
+
+Decken die Nachweise den vorgelegten Stand und den gesamten Auftrag einschließlich aller Nachträge ab? Welche Fehler oder Prüfungen sind noch offen?
 
 ## Ergebnis und Übergabe
 
-Halte fest, was du an welchem Stand ausprobiert und beobachtet hast. Nenne die Abnahmeentscheidung oder die konkret ausstehende Prüfung. Hängt ein Folgeticket davon ab, nenne es und halte fest, was währenddessen weitergehen kann. Verwende teilbare Testdaten.
+Was hast du an welchem Stand geprüft und beobachtet? Halte technische Prüfung, persönliche Entscheidung, Integration und Veröffentlichung getrennt fest, soweit sie anstehen.
+
+Was kann im nächsten Ticket weitergehen, was muss warten? Nenne den nächsten konkreten Schritt so, dass eine neue Sitzung ohne Chatverlauf starten kann.

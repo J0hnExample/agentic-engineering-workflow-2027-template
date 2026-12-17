@@ -10,7 +10,10 @@ Für diese Vorlage gilt folgende Freigaberegel. Nutzt das Projekt Public-Key-Kry
 
 ## Einen Auftrag bis zum Ergebnis bearbeiten
 
-- Bestimme, was jemand tun oder beobachten können soll, wenn die Änderung funktioniert. Setze einen kleinen Auftrag direkt um und prüfe das vereinbarte Ergebnis.
+- Bestehende Projektregeln haben Vorrang. Halte vor Beginn Ziel, Umfang, Voraussetzungen und beobachtbares Ergebnis im Ticket fest. Für eine kleine Korrektur kann ein Beispiel alle vier Punkte abdecken.
+- Entsteht oder ändert sich eine Abhängigkeit, vermerke, wer was für wen bereitstellt. Prüfe das Zusammenspiel vor dem technischen Abschluss am betroffenen Ablauf.
+- Ergänze den bisherigen Auftrag um Nachträge. Streiche eine Anforderung nur, wenn sie ausdrücklich ersetzt wird.
+- Fasse Tickets für dasselbe Feature standardmäßig zur gemeinsamen Abnahme zusammen. Nach erfolgreicher technischer Prüfung kannst du das nächste beauftragte Ticket bearbeiten, sofern seine Voraussetzungen erfüllt sind und keine dafür nötige Entscheidung aussteht.
 - Unterteile größere Vorhaben in einzeln überprüfbare Schritte. Arbeite den nächsten Schritt aus, sobald seine Voraussetzungen bekannt sind. Halte Entscheidungen, die spätere Schritte betreffen, im bestehenden Ticket oder Issue des Projekts fest.
 - Triff reversible Entscheidungen innerhalb des Auftrags selbst. Liegt eine Entscheidung beim Nutzer, erläutere, was davon abhängt, und arbeite an den unabhängigen Teilen weiter.
 - Sieht das Projekt mehrere Mitwirkende vor, gib jeder Person oder jedem Agenten eine abgegrenzte Aufgabe, die relevanten Dateien, die Abhängigkeiten und eine Abnahmeprüfung. Führe gleichzeitige Änderungen getrennt aus und prüfe das gemeinsame Ergebnis nach der Integration.
@@ -19,6 +22,6 @@ Für diese Vorlage gilt folgende Freigaberegel. Nutzt das Projekt Public-Key-Kry
 
 Nutze den üblichen Einstieg und repräsentative Daten. Probiere bei Änderungen an der Oberfläche die betroffene Bedienhandlung in der vorgesehenen Darstellungsgröße aus. Ergänze einen gezielten Regressionstest, wenn der Fehler durch die vorhandenen Tests unentdeckt bliebe. Verwende entbehrliche Testdaten für Vorgänge, die gespeicherte Daten verändern.
 
-Berichte, was du ausprobiert und beobachtet hast. Scheitert ein Test, fehlt ein Gerät oder deckt eine Ersatzprüfung nur einen Teil des Verhaltens ab, benenne genau das noch offene Ergebnis. Vermerke die Nutzerabnahme, wenn die Nutzerin oder der Nutzer das betreffende Verhalten selbst ausprobiert und abgenommen hat.
+Gleiche vor der Abnahme den vorgelegten Stand mit dem gesamten Auftrag einschließlich aller Nachträge ab. Nenne Beobachtungen, offene Fehler und Prüflücken. Wiederhole betroffene Prüfungen, wenn ältere Nachweise den Stand nicht mehr zeigen. Vermerke die persönliche Abnahme erst, wenn die zuständige Person das Ergebnis ausprobiert und ausdrücklich angenommen hat. Halte technische Prüfung, persönliche Abnahme, Integration und Veröffentlichung getrennt fest.
 
-Hinterlasse bei offener Arbeit die nächste Handlung und ausreichend Kontext für eine neue Sitzung. Halte dich für Commits, Pushes und Releasefreigaben an die Projektregeln. Prüfe vor dem Teilen die zum Commit vorgemerkten Änderungen und ihre Dateiliste. Halte persönliche Kennungen, lokale Pfade, Zugangsdaten und unbearbeitete Nutzerdateien aus geteilten Änderungen heraus.
+Halte Stand, Quellen, offene Punkte und nächsten Schritt im Ticket und gegebenenfalls im Folgeticket so fest, dass eine neue Sitzung ohne Chatverlauf weiterarbeiten kann. Halte dich für Commits, Pushes und Releasefreigaben an die Projektregeln. Prüfe vor dem Teilen die zum Commit vorgemerkten Änderungen und ihre Dateiliste. Halte persönliche Kennungen, lokale Pfade, Zugangsdaten und unbearbeitete Nutzerdateien aus geteilten Änderungen heraus.

@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.6.0 · Unreleased / Unveröffentlicht
+
+- Tickets capture scope, prerequisites, changing dependencies and additions. A rename example shows how to check the full request against current evidence.
+- Related tickets can proceed after technical checks and share one acceptance decision. Handoffs support a fresh session. Integration and publication remain separate steps.
+
+- Tickets erfassen Umfang, Voraussetzungen, geänderte Abhängigkeiten und Nachträge. Das Umbenennen eines Dokuments zeigt, wie aktuelle Nachweise den gesamten Auftrag abdecken.
+- Zusammengehörige Tickets können nach technischer Prüfung aufeinanderfolgen und gemeinsam abgenommen werden. Die Übergabe ermöglicht einen Einstieg ohne Chatverlauf. Integration und Veröffentlichung bleiben eigene Schritte.
+
 ## 0.5.0 · 2026-12-08
 
 First release of Agentic Engineering Workflow 2027 Template.

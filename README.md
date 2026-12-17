@@ -27,7 +27,11 @@ Working offline? Substitute the path to the downloaded README. To create a new r
 
 ## Work on a ticket
 
-For a small fix, give the agent the action and the result you expect. For a sequence, agree who accepts each ticket, which checks can run automatically and when a dependent change needs a person's verdict. A fresh session can start with “Read ticket 12, try its first open check and record what you observe.”
+For a small fix, one example is enough. “Rename Draft to Report. When you reopen the document, its title should be Report.” Try it and record the title you see.
+
+If saving and displaying the title take two tickets, agree to review them together. Once the storage check passes, work on the second ticket can begin if no decision is pending. If the document list now needs the title too, record that storage supplies it to the list. Check both views after restarting.
+
+If the list shows “Report” but the editor shows “Draft”, the original bug is still open. A screenshot taken before the restart cannot demonstrate the outcome. Record the tested revision and give the next step in the ticket, for example “Open Report from the list and compare the two titles.” After the fix, recheck both views before asking for joint acceptance. Follow project rules for integration and publication.
 
 Revisit a workflow rule when the model, tools or project changes. Keep the checks that still demonstrate something people depend on. This template has a specific [post-quantum release policy](templates/project-starts.md#cryptography) for projects that use public-key cryptography.
 

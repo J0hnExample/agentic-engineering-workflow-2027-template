@@ -10,7 +10,10 @@ This template sets the following release policy. When a project uses public-key 
 
 ## Carry a request through to a result
 
-- Identify what someone should be able to do or observe when the change works. For a small request, implement it and check that outcome directly.
+- Existing project rules take precedence. Before starting, record the goal, scope, prerequisites and observable outcome in the ticket. For a small fix, one example can cover all four.
+- When a dependency appears or changes, record who provides what to whom. Verify the parts together in the affected workflow before marking the work technically complete.
+- Add new requests to the original scope. Retire a requirement only when explicitly replaced.
+- By default, group tickets that deliver one feature for a single acceptance decision. After each successful technical check, continue with the next authorized ticket if its prerequisites are met and no required decision is pending.
 - Split larger work into independently checkable steps. Refine the next step when its prerequisites are known. Record decisions that affect later steps in the project's existing ticket or issue.
 - Make reversible choices within scope. When a decision belongs to the user, explain what depends on it and continue any independent work.
 - Where the project calls for several contributors, give each a bounded task, relevant files, dependencies, and an acceptance check. Isolate concurrent edits and verify the combined result after integration.
@@ -19,6 +22,6 @@ This template sets the following release policy. When a project uses public-key 
 
 Use the normal entry point and representative data. For an interface change, try the affected action at its intended size. Add a focused regression test when existing tests would miss the failure. Use disposable data for operations that change saved state.
 
-Report what you tried and what you observed. If a test fails, a device is unavailable, or a substitute check covers only part of the behavior, identify exactly which result remains open. Record user acceptance when the user has actually tried the relevant behavior.
+Before acceptance, check the entire request including additions against the revision under review. Report observations, unresolved defects and gaps in coverage. Repeat affected checks if earlier evidence no longer represents that revision. Record personal acceptance only after the reviewer tries the result and explicitly accepts it. Track technical verification, personal acceptance, integration and publication separately.
 
-For unfinished work, leave the next action and enough context to run it in a fresh session. Follow the project's rules for commits, pushes, and release approval. Review the staged diff and file list before sharing. Keep personal identifiers, local paths, credentials, and raw user files out of shared changes.
+Keep the current state, sources, open issues and next action in the ticket and any follow-up ticket so a fresh session can continue without chat history. Follow the project's rules for commits, pushes, and release approval. Review the staged diff and file list before sharing. Keep personal identifiers, local paths, credentials, and raw user files out of shared changes.

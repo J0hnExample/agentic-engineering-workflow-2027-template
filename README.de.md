@@ -27,7 +27,11 @@ Offline kannst du die URL durch den Pfad zur heruntergeladenen README ersetzen. 
 
 ## Mit einem Ticket arbeiten
 
-Für eine kleine Reparatur genügen Handlung und erwartetes Ergebnis. Vereinbart bei einer Serie, wer jedes Ticket abnimmt, welche Prüfungen automatisch laufen dürfen und wann abhängige Arbeit ein menschliches Urteil braucht. Eine neue Sitzung kann mit „Lies Ticket 12, probiere den ersten offenen Prüfschritt aus und halte fest, was du beobachtest“ einsteigen.
+Für eine kleine Korrektur genügt ein Beispiel wie „Nach dem Umbenennen von Entwurf in Bericht soll beim erneuten Öffnen Bericht erscheinen.“ Prüfe das direkt und notiere den angezeigten Titel.
+
+Verteilen sich Speichern und Anzeigen auf zwei Tickets, vereinbart eine gemeinsame Abnahme. Sobald der Speichertest bestanden ist, kann das zweite Ticket beginnen, sofern keine Entscheidung mehr aussteht. Braucht die Dokumentliste jetzt ebenfalls den Titel, halte fest, dass der Speicher ihn an die Liste liefert. Prüfe beide Ansichten nach dem Neustart.
+
+Zeigt die Liste „Bericht“, der Editor aber „Entwurf“, bleibt der ursprüngliche Fehler offen. Ein Bildschirmfoto vor dem Neustart belegt das Ergebnis nicht. Hinterlasse im Ticket den geprüften Stand und als nächsten Schritt „Öffne Bericht aus der Liste und vergleiche beide Titel.“ Erst nach der Korrektur und erneuten Prüfung beider Ansichten steht die gemeinsame Abnahme an. Integration und Veröffentlichung folgen den jeweiligen Projektregeln.
 
 Prüfe eine Regel erneut, wenn sich Modell, Werkzeuge oder Projekt ändern. Behalte die Prüfungen, die weiterhin etwas für die Nutzer Wesentliches belegen. Für Projekte mit Public-Key-Kryptografie legt die Vorlage eine eigene [Post-Quanten-Freigaberegel](templates/project-starts.de.md#cryptography) fest.
 
