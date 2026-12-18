@@ -4,6 +4,8 @@
 
 Use this template to agree with your coding agent on what to build and how you will check the result. [AGENTS.md](AGENTS.md) holds the working rules. A [ticket](templates/ticket.md) records one request and the next step.
 
+The [ticket rules](AGENTS.md#ticket-rules) apply to this project. To use them across projects, copy just that section into your global `AGENTS.md`. First check that the branch and approval rules suit your projects. Existing project rules take precedence.
+
 ## Quick start
 
 Open your project or an empty folder in a coding agent that can also read the template. You can start with two text files, one for the rules and one for the first ticket. If you already have project instructions and a board, keep using them.

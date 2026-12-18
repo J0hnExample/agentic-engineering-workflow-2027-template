@@ -4,6 +4,8 @@
 
 Mit dieser Vorlage vereinbarst du mit deinem Coding-Agenten, was er umsetzen soll und wie du das Ergebnis prüfst. Die Arbeitsregeln stehen in [AGENTS.md](AGENTS.md) und liegen auch [auf Deutsch](AGENTS.de.md) vor. Ein [Ticket](templates/ticket.de.md) hält den einzelnen Auftrag und den nächsten Schritt fest.
 
+Die [Ticketregeln](AGENTS.de.md#ticketregeln) gelten hier im Projekt. Wenn du sie projektübergreifend nutzen möchtest, übernimm nur diesen Abschnitt in deine globale `AGENTS.md`. Prüfe vorher, ob Branch- und Freigaberegeln zu deinen Projekten passen. Bestehende Projektregeln haben Vorrang.
+
 ## Schnellstart
 
 Öffne dein Projekt oder einen leeren Ordner in einem Coding-Agenten, der auch die Vorlage lesen kann. Zum Start genügen zwei Textdateien, eine für die Regeln und eine für das erste Ticket. Hast du schon Projektanweisungen und ein Board, verwende sie weiter.
