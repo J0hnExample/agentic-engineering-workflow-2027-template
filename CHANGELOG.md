@@ -1,6 +1,6 @@
 # Release notes
 
-## 0.6.0 · Unreleased / Unveröffentlicht
+## 0.6.0 · 2026-12-19
 
 - The quick start follows a recipe calculator from an empty folder to personal acceptance, with offline instructions, a prompt for the next chat and a short ticket format for small fixes.
 - Tickets capture scope, prerequisites, changing dependencies and additions. A rename example shows how to check the full request against current evidence.
