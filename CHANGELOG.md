@@ -1,5 +1,15 @@
 # Release notes
 
+## 0.6.1 · 2026-12-19
+
+- All five application profiles now pair planning with checks. Google Play illustrates store requirements. A separate section covers privacy and release contents.
+- The rename example uses `422` for an invalid title and `409` for a duplicate. Existing API contracts take precedence.
+- Login checks now cover throttling, account recovery, explicit `SameSite` settings and CSRF protection for cookie-based authentication.
+
+- Alle fünf Anwendungsprofile trennen Planung und Prüfung. Google Play dient als Store-Beispiel. Datenschutz und Lieferumfang haben einen eigenen Abschnitt.
+- Das Beispiel zum Umbenennen verwendet `422` für einen ungültigen Titel und `409` für einen bereits vergebenen Titel. Bestehende API-Verträge haben Vorrang.
+- Die Anmeldeprüfungen umfassen jetzt die Begrenzung von Fehlversuchen, Kontowiederherstellung, explizite `SameSite`-Einstellungen und CSRF-Schutz bei Cookie-Anmeldung.
+
 ## 0.6.0 · 2026-12-19
 
 - The quick start follows a recipe calculator from an empty folder to personal acceptance, with offline instructions, a prompt for the next chat and a short ticket format for small fixes.
