@@ -4,11 +4,15 @@
 
 Use this template to agree with your coding agent on what to build and how you will check the result. A [ticket](templates/ticket.md) records one request and the next step.
 
+**This workflow applies only to the repository where you set it up.** It leaves your global `AGENTS.md` unchanged.
+
 This workflow is designed primarily for **ChatGPT and Codex** with **GPT-6.3 Astra** and **all GPT-6.2 variants**.
 
-For Codex, project rules go in `AGENTS.md` whether you choose [English](AGENTS.md) or [German](AGENTS.de.md). If you use another agent, ask it to check which rules it can adopt directly and which need adapting before setup.
+The working rules are available in [English](AGENTS.md) and [German](AGENTS.de.md). If you use another agent, ask it to check which rules it can adopt directly and which need adapting before setup.
 
-The [ticket rules](AGENTS.md#ticket-rules) apply to this project. Existing project rules take precedence.
+Your existing project rules take precedence over the [ticket rules](AGENTS.md#ticket-rules) in this template.
+
+For Codex, we recommend keeping only general working preferences and system-specific instructions in `~/.codex/AGENTS.md`. Put project-specific rules, including this workflow, in `AGENTS.md` at the repository root.
 
 ## Quick start
 

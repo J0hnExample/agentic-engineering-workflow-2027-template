@@ -4,11 +4,15 @@
 
 Mit dieser Vorlage vereinbarst du mit deinem Coding-Agenten, was er umsetzen soll und wie du das Ergebnis prüfst. Ein [Ticket](templates/ticket.de.md) hält den einzelnen Auftrag und den nächsten Schritt fest.
 
+**Dieser Workflow gilt nur für das Repository, in dem du ihn einrichtest.** Deine globale `AGENTS.md` bleibt unverändert.
+
 Der Workflow ist vor allem für **ChatGPT und Codex** mit **GPT-6.3 Astra** und **allen Varianten von GPT-6.2** gedacht.
 
-Für Codex heißt die Regeldatei im Projekt `AGENTS.md`, egal ob du [Deutsch](AGENTS.de.md) oder [Englisch](AGENTS.md) wählst. Nutzt du einen anderen Agenten, lass ihn vor der Einrichtung prüfen, welche Regeln er übernehmen kann und was er anpassen muss.
+Die Arbeitsregeln gibt es auf [Deutsch](AGENTS.de.md) und [Englisch](AGENTS.md). Nutzt du einen anderen Agenten, lass ihn vor der Einrichtung prüfen, welche Regeln er übernehmen kann und was er anpassen muss.
 
-Die [Ticketregeln](AGENTS.de.md#ticketregeln) gelten hier im Projekt. Bestehende Projektregeln haben Vorrang.
+Deine bestehenden Projektregeln haben Vorrang vor den [Ticketregeln](AGENTS.de.md#ticketregeln) dieser Vorlage.
+
+Für Codex empfehlen wir, in `~/.codex/AGENTS.md` nur allgemeine Verhaltensregeln und systemspezifische Anweisungen festzuhalten. Projektspezifische Regeln einschließlich dieses Workflows gehören in die `AGENTS.md` im Stammverzeichnis des Repositorys.
 
 ## Schnellstart
 
