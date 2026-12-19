@@ -2,13 +2,17 @@
 
 [Deutsch](README.de.md)
 
-Use this template to agree with your coding agent on what to build and how you will check the result. [AGENTS.md](AGENTS.md) holds the working rules. A [ticket](templates/ticket.md) records one request and the next step.
+Use this template to agree with your coding agent on what to build and how you will check the result. A [ticket](templates/ticket.md) records one request and the next step.
 
-The [ticket rules](AGENTS.md#ticket-rules) apply to this project. To use them across projects, copy just that section into your global `AGENTS.md`. First check that the branch and approval rules suit your projects. Existing project rules take precedence.
+This workflow is designed primarily for **ChatGPT and Codex** with **GPT-6.3 Astra** and **all GPT-6.2 variants**.
+
+For Codex, project rules go in `AGENTS.md` whether you choose [English](AGENTS.md) or [German](AGENTS.de.md). If you use another agent, ask it to check which rules it can adopt directly and which need adapting before setup.
+
+The [ticket rules](AGENTS.md#ticket-rules) apply to this project. Existing project rules take precedence.
 
 ## Quick start
 
-Open your project or an empty folder in a coding agent that can also read the template. You can start with two text files, one for the rules and one for the first ticket. If you already have project instructions and a board, keep using them.
+Open your project or an empty folder in your coding agent. In a chat without write access, you’ll get the agreed text to paste into your project.
 
 Replace the first paragraph of this prompt with your idea, who it is for and an example of the result you expect. For an existing project, just describe the first change you want.
 
@@ -16,25 +20,42 @@ Replace the first paragraph of this prompt with your idea, who it is for and an 
 I want a browser-based recipe calculator for my kitchen.
 If 2 servings need 200 g, the calculator should show 300 g for 3 servings.
 
+If I haven’t chosen a language for the workflow yet, ask me
+“Should I set up the workflow in English or German?” and wait for my answer.
+
 Read https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.md
-and follow the links to the working rules and guidance for my project type.
-Inspect the project folder. Use the existing rules, board and launch command
-where available. Ask only about decisions that would change the setup.
-Propose the rules and the first ticket. Show me which files or board entries
-you would change or create and why.
-Wait for my confirmation. Then set up only the agreed parts
-and show me the next step. Hold off on implementation.
-Bring in the whole template only if I ask. Include the source credit and
-license notice with any template text you copy.
+and switch to the linked German edition if needed. Read the working rules
+and guidance for my project type in the chosen language.
+
+This workflow is designed primarily for ChatGPT and Codex with GPT-6.3 Astra
+and all GPT-6.2 variants. Check the project or the information I provide to
+identify which rules apply and which take precedence. For Codex, use AGENTS.md.
+If you’re another agent, check where you load project instructions from
+and which format you support. Propose how to adopt the rules and explain
+any necessary changes or limitations.
+
+Keep all required workflow rules in the project. Leave global files
+unchanged. Keep existing project rules and propose only what’s missing.
+Use any existing ticket templates, board and launch command.
+If the project has no ticket format, suggest saving the linked ticket
+template in the project and linking to it from the project instructions.
+
+Propose the first ticket. Show me which files or board entries you would
+change or create and why. Ask only about decisions that would change the setup.
+Wait for my confirmation. Then set up only the agreed rules, project
+profiles and tickets in the chosen language. Do not copy a second language
+version. If you lack write access, give me the approved text to paste.
+Show me the next step. Hold off on implementation.
+Include the source credit and license notice with any template text you copy.
 ```
 
-**Working offline or using a specific version?** Extract the full archive. Replace the URL in the prompt with the path to `README.md` in the extracted folder. Keep the other files there so the agent can follow the links. You can also copy the [ticket template](templates/ticket.md) on its own.
+**Working offline or using a specific version?** Extract the full archive outside the target project. Replace the URL in the prompt with the path to `README.md` in the extracted folder. Keep the other files there so the agent can follow the links. You can also copy the [ticket template](templates/ticket.md) on its own.
 
-To create a new repository with the full template, choose **Use this template** on GitHub.
+**New repository** — Start with the prompt in an empty repository. GitHub’s **Use this template** copies both languages.
 
 ## From an empty folder to your first review
 
-You agree to put the rules in `AGENTS.md` and the first ticket in `servings.md`. Here is what the ticket might look like.
+In this example, you use Codex and agree to put the rules in `AGENTS.md` and the first ticket in `servings.md`. Here is what the ticket might look like.
 
 ```text
 # Adjust a quantity for a different number of servings
