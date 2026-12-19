@@ -2,13 +2,17 @@
 
 [English](README.md)
 
-Mit dieser Vorlage vereinbarst du mit deinem Coding-Agenten, was er umsetzen soll und wie du das Ergebnis prüfst. Die Arbeitsregeln stehen in [AGENTS.md](AGENTS.md) und liegen auch [auf Deutsch](AGENTS.de.md) vor. Ein [Ticket](templates/ticket.de.md) hält den einzelnen Auftrag und den nächsten Schritt fest.
+Mit dieser Vorlage vereinbarst du mit deinem Coding-Agenten, was er umsetzen soll und wie du das Ergebnis prüfst. Ein [Ticket](templates/ticket.de.md) hält den einzelnen Auftrag und den nächsten Schritt fest.
+
+Der Workflow ist vor allem für **ChatGPT und Codex** mit **GPT-6.3 Astra** und **allen Varianten von GPT-6.2** gedacht.
+
+Für Codex heißt die Regeldatei im Projekt `AGENTS.md`, egal ob du [Deutsch](AGENTS.de.md) oder [Englisch](AGENTS.md) wählst. Nutzt du einen anderen Agenten, lass ihn vor der Einrichtung prüfen, welche Regeln er übernehmen kann und was er anpassen muss.
 
 Die [Ticketregeln](AGENTS.de.md#ticketregeln) gelten hier im Projekt. Bestehende Projektregeln haben Vorrang.
 
 ## Schnellstart
 
-Öffne dein Projekt oder einen leeren Ordner in einem Coding-Agenten, der auch die Vorlage lesen kann. Zum Start genügen zwei Textdateien, eine für die Regeln und eine für das erste Ticket. Hast du schon Projektanweisungen und ein Board, verwende sie weiter.
+Öffne dein Projekt oder einen leeren Ordner in deinem Coding-Agenten. In einem Chat ohne Schreibzugriff erhältst du die vereinbarten Texte zum Einfügen.
 
 Passe den ersten Absatz des Prompts an. Was möchtest du für wen entwickeln? Woran erkennst du, dass es funktioniert? Bei einem bestehenden Projekt genügt die erste gewünschte Änderung.
 
@@ -23,18 +27,28 @@ und warte auf meine Antwort.
 Lies https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.de.md
 und wechsle bei Bedarf zur verlinkten englischen Fassung. Lies die Regeln
 und Hinweise für meine Projektart in der gewählten Sprache.
-Prüfe den Projektordner. Alle nötigen Workflow-Regeln gehören ins Projekt.
-Lass globale Dateien unverändert. Behalte bestehende Projektregeln bei
-und schlage nur vor, was fehlt. Nutze vorhandene Ticketvorlagen, das Board
-und den üblichen Startbefehl. Fehlt ein Ticketformat, schlage vor, die
-verlinkte Ticketvorlage im Projekt abzulegen und in AGENTS.md darauf zu verweisen.
+
+Der Workflow ist vor allem für ChatGPT und Codex mit GPT-6.3 Astra und
+allen Varianten von GPT-6.2 gedacht. Prüfe im Projekt oder anhand meiner
+Angaben, welche Regeln gelten und welche Vorrang haben. Verwende für Codex
+AGENTS.md. Wenn du ein anderer Agent bist, prüfe, wo und in welchem Format
+du Projektregeln lädst. Schlage mir vor, wie du die Regeln übernimmst,
+und nenne nötige Anpassungen und Grenzen.
+
+Alle nötigen Workflow-Regeln gehören ins Projekt. Lass globale Dateien
+unverändert. Behalte bestehende Projektregeln bei und schlage nur vor,
+was fehlt. Nutze vorhandene Ticketvorlagen, das Board und den üblichen
+Startbefehl. Fehlt ein Ticketformat, schlage vor, die verlinkte Ticketvorlage
+im Projekt abzulegen und in den Projektregeln darauf zu verweisen.
+
 Schlage mir das erste Ticket vor. Zeige mir, welche Dateien oder Board-Einträge
 du ändern oder anlegen würdest und warum. Frage nur nach Entscheidungen,
 die die Einrichtung verändern.
 Warte auf meine Bestätigung. Richte dann nur die vereinbarten Regeln,
 Projektprofile und Tickets in der gewählten Sprache ein. Übernimm keine
-zweite Sprachfassung. Verwende für neue Projektregeln immer AGENTS.md.
-Zeige mir den nächsten Schritt. Beginne noch nicht mit der Umsetzung.
+zweite Sprachfassung. Ohne Schreibzugriff gib mir die bestätigten Texte
+zum Einfügen. Zeige mir den nächsten Schritt. Beginne noch nicht mit
+der Umsetzung.
 Füge bei übernommenem Text Quellenangabe und Lizenzhinweis bei.
 ```
 
@@ -44,7 +58,7 @@ Füge bei übernommenem Text Quellenangabe und Lizenzhinweis bei.
 
 ## Vom leeren Ordner zur ersten Abnahme
 
-Du bestätigst den Vorschlag, die Regeln in `AGENTS.md` und das erste Ticket in `portionen.md` abzulegen. So könnte das Ticket aussehen.
+In diesem Beispiel nutzt du Codex und bestätigst den Vorschlag, die Regeln in `AGENTS.md` und das erste Ticket in `portionen.md` abzulegen. So könnte das Ticket aussehen.
 
 ```text
 # Portionen umrechnen
