@@ -22,10 +22,13 @@ If I haven’t chosen a language for the workflow yet, ask me
 Read https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.md
 and switch to the linked German edition if needed. Read the working rules
 and guidance for my project type in the chosen language.
-Inspect the project folder. Use the existing rules, board and launch command
-where available. Ask only about decisions that would change the setup.
-Propose the rules and the first ticket. Show me which files or board entries
-you would change or create and why.
+Inspect the project folder. Keep all required workflow rules in the project.
+Leave global files unchanged. Keep existing project rules and propose only
+what’s missing. Use any existing ticket templates, board and launch command.
+If the project has no ticket format, suggest saving the linked ticket
+template in the project and linking to it from AGENTS.md.
+Propose the first ticket. Show me which files or board entries you would
+change or create and why. Ask only about decisions that would change the setup.
 Wait for my confirmation. Then set up only the agreed rules, project
 profiles and tickets in the chosen language. Do not copy a second language
 version. Use AGENTS.md for new project rules in either language.

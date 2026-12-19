@@ -23,11 +23,14 @@ und warte auf meine Antwort.
 Lies https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.de.md
 und wechsle bei Bedarf zur verlinkten englischen Fassung. Lies die Regeln
 und Hinweise für meine Projektart in der gewählten Sprache.
-Prüfe den Projektordner. Nutze bestehende Regeln, das Board und den üblichen
-Startbefehl, falls vorhanden. Frage nur nach Entscheidungen, die die
-Einrichtung verändern.
-Schlage mir die Regeln und das erste Ticket vor. Zeige mir, welche Dateien
-oder Board-Einträge du dafür ändern oder anlegen würdest und warum.
+Prüfe den Projektordner. Alle nötigen Workflow-Regeln gehören ins Projekt.
+Lass globale Dateien unverändert. Behalte bestehende Projektregeln bei
+und schlage nur vor, was fehlt. Nutze vorhandene Ticketvorlagen, das Board
+und den üblichen Startbefehl. Fehlt ein Ticketformat, schlage vor, die
+verlinkte Ticketvorlage im Projekt abzulegen und in AGENTS.md darauf zu verweisen.
+Schlage mir das erste Ticket vor. Zeige mir, welche Dateien oder Board-Einträge
+du ändern oder anlegen würdest und warum. Frage nur nach Entscheidungen,
+die die Einrichtung verändern.
 Warte auf meine Bestätigung. Richte dann nur die vereinbarten Regeln,
 Projektprofile und Tickets in der gewählten Sprache ein. Übernimm keine
 zweite Sprachfassung. Verwende für neue Projektregeln immer AGENTS.md.
