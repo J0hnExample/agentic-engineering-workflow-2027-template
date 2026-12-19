@@ -16,22 +16,28 @@ Passe den ersten Absatz des Prompts an. Was möchtest du für wen entwickeln? Wo
 Ich möchte für meine Küche einen Rezeptrechner im Browser.
 Wenn ich für 2 Portionen 200 g brauche, soll er für 3 Portionen 300 g anzeigen.
 
+Falls ich die Sprache für den Workflow noch nicht festgelegt habe,
+frag mich „Soll ich den Workflow auf Deutsch oder Englisch einrichten?“
+und warte auf meine Antwort.
+
 Lies https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.de.md
-und die verlinkten Arbeitsregeln und Hinweise für meine Projektart.
-Arbeite auf Deutsch. Prüfe den Projektordner. Nutze bestehende Regeln,
-das Board und den üblichen Startbefehl, falls vorhanden. Frage nur nach
-Entscheidungen, die die Einrichtung verändern.
+und wechsle bei Bedarf zur verlinkten englischen Fassung. Lies die Regeln
+und Hinweise für meine Projektart in der gewählten Sprache.
+Prüfe den Projektordner. Nutze bestehende Regeln, das Board und den üblichen
+Startbefehl, falls vorhanden. Frage nur nach Entscheidungen, die die
+Einrichtung verändern.
 Schlage mir die Regeln und das erste Ticket vor. Zeige mir, welche Dateien
 oder Board-Einträge du dafür ändern oder anlegen würdest und warum.
-Warte auf meine Bestätigung. Richte dann nur die vereinbarten Teile ein
-und zeige mir den nächsten Schritt. Beginne noch nicht mit der Umsetzung.
-Übernimm die ganze Vorlage nur auf Wunsch. Füge bei übernommenem Text
-Quellenangabe und Lizenzhinweis bei.
+Warte auf meine Bestätigung. Richte dann nur die vereinbarten Regeln,
+Projektprofile und Tickets in der gewählten Sprache ein. Übernimm keine
+zweite Sprachfassung. Verwende für neue Projektregeln immer AGENTS.md.
+Zeige mir den nächsten Schritt. Beginne noch nicht mit der Umsetzung.
+Füge bei übernommenem Text Quellenangabe und Lizenzhinweis bei.
 ```
 
-**Offline oder mit einer bestimmten Version** — Entpacke das vollständige Archiv. Ersetze die URL im Prompt durch den Pfad zur `README.de.md` im entpackten Ordner. Lass die übrigen Dateien dort, damit der Agent den Links folgen kann. Die [Ticketvorlage](templates/ticket.de.md) kannst du auch einzeln kopieren.
+**Offline oder mit einer bestimmten Version** — Entpacke das vollständige Archiv außerhalb des Zielprojekts. Ersetze die URL im Prompt durch den Pfad zur `README.de.md` im entpackten Ordner. Lass die übrigen Dateien dort, damit der Agent den Links folgen kann. Die [Ticketvorlage](templates/ticket.de.md) kannst du auch einzeln kopieren.
 
-Für ein neues Repository mit der vollständigen Vorlage wähle auf GitHub **Use this template**.
+**Neues Repository** — Starte mit dem Prompt in einem leeren Repository. GitHubs **Use this template** kopiert beide Sprachfassungen.
 
 ## Vom leeren Ordner zur ersten Abnahme
 

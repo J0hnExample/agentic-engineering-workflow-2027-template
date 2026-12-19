@@ -16,21 +16,26 @@ Replace the first paragraph of this prompt with your idea, who it is for and an 
 I want a browser-based recipe calculator for my kitchen.
 If 2 servings need 200 g, the calculator should show 300 g for 3 servings.
 
+If I haven’t chosen a language for the workflow yet, ask me
+“Should I set up the workflow in English or German?” and wait for my answer.
+
 Read https://raw.githubusercontent.com/J0hnExample/agentic-engineering-workflow-2027-template/main/README.md
-and follow the links to the working rules and guidance for my project type.
+and switch to the linked German edition if needed. Read the working rules
+and guidance for my project type in the chosen language.
 Inspect the project folder. Use the existing rules, board and launch command
 where available. Ask only about decisions that would change the setup.
 Propose the rules and the first ticket. Show me which files or board entries
 you would change or create and why.
-Wait for my confirmation. Then set up only the agreed parts
-and show me the next step. Hold off on implementation.
-Bring in the whole template only if I ask. Include the source credit and
-license notice with any template text you copy.
+Wait for my confirmation. Then set up only the agreed rules, project
+profiles and tickets in the chosen language. Do not copy a second language
+version. Use AGENTS.md for new project rules in either language.
+Show me the next step. Hold off on implementation.
+Include the source credit and license notice with any template text you copy.
 ```
 
-**Working offline or using a specific version?** Extract the full archive. Replace the URL in the prompt with the path to `README.md` in the extracted folder. Keep the other files there so the agent can follow the links. You can also copy the [ticket template](templates/ticket.md) on its own.
+**Working offline or using a specific version?** Extract the full archive outside the target project. Replace the URL in the prompt with the path to `README.md` in the extracted folder. Keep the other files there so the agent can follow the links. You can also copy the [ticket template](templates/ticket.md) on its own.
 
-To create a new repository with the full template, choose **Use this template** on GitHub.
+**New repository** — Start with the prompt in an empty repository. GitHub’s **Use this template** copies both languages.
 
 ## From an empty folder to your first review
 
