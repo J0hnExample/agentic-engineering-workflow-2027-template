@@ -24,11 +24,14 @@ This template sets the following release policy. When a project uses public-key 
 
 ## Project work
 
+- Limit changes to the agreed goal. Avoid unrequested refactoring, speculative abstractions and extra features.
 - Split larger work into independently checkable steps. Refine the next step when its prerequisites are known. Record decisions that affect later steps in the project's existing ticket or issue.
 - Make reversible choices within scope. When a decision belongs to the user, explain what depends on it and continue any independent work.
 - Where the project calls for several contributors, give each a bounded task, relevant files, dependencies, and an acceptance check. Isolate concurrent edits and verify the combined result after integration.
 
 ## Verify and hand off
+
+Choose the smallest check that reliably demonstrates the agreed requirements. One result can cover several criteria. Do not set blanket coverage targets or write tests for hypothetical future needs. Account for concrete risks and mandatory project requirements.
 
 Use the normal entry point and representative data. For an interface change, try the affected action at its intended size. Add a focused regression test when existing tests would miss the failure. Use disposable data for operations that change saved state.
 

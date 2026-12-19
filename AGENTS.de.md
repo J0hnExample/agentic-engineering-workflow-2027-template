@@ -24,11 +24,14 @@ Für diese Vorlage gilt folgende Freigaberegel. Nutzt das Projekt Public-Key-Kry
 
 ## Projektarbeit
 
+- Beschränke Änderungen auf das vereinbarte Ziel. Vermeide ungefragte Refaktorierungen, spekulative Abstraktionen und zusätzliche Funktionen.
 - Unterteile größere Vorhaben in einzeln überprüfbare Schritte. Arbeite den nächsten Schritt aus, sobald seine Voraussetzungen bekannt sind. Halte Entscheidungen, die spätere Schritte betreffen, im bestehenden Ticket oder Issue des Projekts fest.
 - Triff reversible Entscheidungen innerhalb des Auftrags selbst. Liegt eine Entscheidung beim Nutzer, erläutere, was davon abhängt, und arbeite an den unabhängigen Teilen weiter.
 - Sieht das Projekt mehrere Mitwirkende vor, gib jeder Person oder jedem Agenten eine abgegrenzte Aufgabe, die relevanten Dateien, die Abhängigkeiten und eine Abnahmeprüfung. Führe gleichzeitige Änderungen getrennt aus und prüfe das gemeinsame Ergebnis nach der Integration.
 
 ## Prüfen und übergeben
+
+Wähle den kleinsten aussagekräftigen Nachweis für die vereinbarten Anforderungen. Ein Nachweis kann mehrere Kriterien abdecken. Setze keine pauschalen Coverage-Ziele und schreibe keine Tests auf Vorrat. Berücksichtige konkrete Risiken und verbindliche Projektvorgaben.
 
 Nutze den üblichen Einstieg und repräsentative Daten. Probiere bei Änderungen an der Oberfläche die betroffene Bedienhandlung in der vorgesehenen Darstellungsgröße aus. Ergänze einen gezielten Regressionstest, wenn der Fehler durch die vorhandenen Tests unentdeckt bliebe. Verwende entbehrliche Testdaten für Vorgänge, die gespeicherte Daten verändern.
 
